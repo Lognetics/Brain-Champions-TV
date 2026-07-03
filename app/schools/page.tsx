@@ -9,7 +9,7 @@ import { stats, site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Participating Schools | Brain Champions TV",
   description:
-    "Meet the secondary schools competing on the national stage of Brain Champions — Nigeria's premier academic quiz TV show. Search, filter and explore every team.",
+    "Meet the secondary schools competing on the national stage of Brain Champions, Nigeria's premier academic quiz TV show. Search, filter and explore every team.",
 };
 
 export default function SchoolsPage() {

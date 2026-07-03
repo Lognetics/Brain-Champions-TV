@@ -8,13 +8,13 @@ import { aboutIntro, images, mission, site, stats, timeline, values, vision } fr
 export const metadata = {
   title: "About Us",
   description:
-    "Brain Champions TV is Nigeria's premier academic quiz show — celebrating brilliance, teamwork and critical thinking to shape tomorrow's leaders, today.",
+    "Brain Champions TV is Nigeria's premier academic quiz show, celebrating brilliance, teamwork and critical thinking to shape tomorrow's leaders, today.",
 };
 
 // Icons paired to the 5 real values (order matches values[] in lib/site)
 const valueIcons: IconName[] = ["medal", "users", "brain", "spark", "star"];
 
-// The real stars of the show — students from schools across the nation.
+// The real stars of the show, students from schools across the nation.
 const team: { name: string; role: string; img: string }[] = [
   { name: "Greenfield International College", role: "Team Captain", img: images.portraits[0] },
   { name: "Loyola Jesuit College", role: "Trivia Whiz", img: images.portraits[1] },
@@ -47,7 +47,7 @@ export default function AboutPage() {
         ]}
       />
 
-      {/* Intro — copy + real image + floating stat badge */}
+      {/* Intro, copy + real image + floating stat badge */}
       <section className="container-bc py-20 sm:py-24">
         <div className="grid items-center gap-12 lg:grid-cols-2">
           <div className="relative order-last lg:order-first">
@@ -81,7 +81,7 @@ export default function AboutPage() {
           <div>
             <SectionHeading
               eyebrow="Our Story"
-              title="More Than a Game Show —"
+              title="More Than a Game Show,"
               highlight="A Movement for Young Minds."
             />
             <Reveal delay={0.1}>
@@ -110,7 +110,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* What We Stand For — values grid */}
+      {/* What We Stand For, values grid */}
       <section className="bg-royal-50/60 py-20 sm:py-24">
         <div className="container-bc">
           <SectionHeading
@@ -176,7 +176,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Our Journey — vertical timeline */}
+      {/* Our Journey, vertical timeline */}
       <section className="bg-royal-50/60 py-20 sm:py-24">
         <div className="container-bc">
           <SectionHeading
@@ -258,7 +258,7 @@ export default function AboutPage() {
           eyebrow="The Stars of the Show"
           title="The Faces of"
           highlight="Brain Champions."
-          subtitle="Real students from schools across the nation — the brilliant young minds who bring the arena to life every single episode."
+          subtitle="Real students from schools across the nation, the brilliant young minds who bring the arena to life every single episode."
         />
         <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {team.map((member, i) => (
@@ -298,7 +298,7 @@ export default function AboutPage() {
             </h2>
             <p className="mt-4 text-base leading-relaxed text-white/75 sm:text-lg">
               Whether you&apos;re a school ready to compete or a brand ready to power the next generation
-              of thinkers — there&apos;s a place for you in the Brain Champions story.
+              of thinkers, there&apos;s a place for you in the Brain Champions story.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <CTAButton href="/register" variant="gold">Register Your School</CTAButton>

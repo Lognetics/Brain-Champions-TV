@@ -5,7 +5,7 @@ import { PageHero, Eyebrow, CTAButton } from "@/components/ui";
 import WatchExplorer from "@/components/WatchExplorer";
 
 export const metadata: Metadata = {
-  title: "Watch — Brain Champions TV",
+  title: "Watch, Brain Champions TV",
   description:
     "Stream Brain Champions live every Saturday at 7PM on the AIT Network, or relive every rapid-fire moment from the full episode archive.",
 };

@@ -9,7 +9,7 @@ import { champions, images } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Leaderboard | Brain Champions TV",
   description:
-    "See who's on top this season — the highest-ranked schools and standout individual champions on Brain Champions, Nigeria's premier academic quiz TV show.",
+    "See who's on top this season, the highest-ranked schools and standout individual champions on Brain Champions, Nigeria's premier academic quiz TV show.",
 };
 
 // Standout champions for the Hall of Fame band (local presentation data).
@@ -24,14 +24,14 @@ export default function LeaderboardPage() {
         eyebrow="Rankings"
         title="The"
         highlight="Leaderboard"
-        subtitle="Points won, buzzers beaten, titles claimed — track exactly who's on top this season as schools and champions battle for academic glory."
+        subtitle="Points won, buzzers beaten, titles claimed, track exactly who's on top this season as schools and champions battle for academic glory."
         crumb="Leaderboard"
       />
 
       {/* Tabs (client) */}
       <LeaderboardTabs />
 
-      {/* Hall of Fame — celebratory dark band */}
+      {/* Hall of Fame, celebratory dark band */}
       <section className="relative overflow-hidden bg-royal-fade py-20 text-white sm:py-24">
         <div className="absolute inset-0 bg-royal-grid bg-[size:46px_46px] opacity-30" />
         <div className="absolute -right-24 -top-24 h-72 w-72 rounded-full bg-gold-400/20 blur-3xl" />

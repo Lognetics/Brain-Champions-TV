@@ -12,12 +12,12 @@ export const metadata = {
     "Partner with Brain Champions TV to invest in education and reach millions. Explore sponsorship packages, our nationwide impact, and become a champion of brilliance.",
 };
 
-// Local copy — benefits of sponsoring (not in lib/site).
+// Local copy, benefits of sponsoring (not in lib/site).
 const benefits: { icon: IconName; title: string; body: string }[] = [
   {
     icon: "globe",
     title: "National Reach",
-    body: "Put your brand in front of over 3 million weekly viewers across all 36 states — on broadcast TV and our growing online platforms.",
+    body: "Put your brand in front of over 3 million weekly viewers across all 36 states, on broadcast TV and our growing online platforms.",
   },
   {
     icon: "school",
@@ -32,7 +32,7 @@ const benefits: { icon: IconName; title: string; body: string }[] = [
   {
     icon: "users",
     title: "Engaged Youth Audience",
-    body: "Connect authentically with students, parents and educators — a passionate, fast-growing community that values learning.",
+    body: "Connect authentically with students, parents and educators, a passionate, fast-growing community that values learning.",
   },
 ];
 
@@ -54,7 +54,7 @@ export default function SponsorsPage() {
           eyebrow="Why Sponsor"
           title="Where Your Brand"
           highlight="Meets Purpose."
-          subtitle="Sponsoring Brain Champions is more than visibility — it's a meaningful investment in the future of education and the next generation of leaders."
+          subtitle="Sponsoring Brain Champions is more than visibility, it's a meaningful investment in the future of education and the next generation of leaders."
         />
         <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {benefits.map((b, i) => (
@@ -194,7 +194,7 @@ export default function SponsorsPage() {
             <div className="relative z-10 mx-auto max-w-3xl text-center">
               <Icon name="quote" size={48} className="mx-auto text-gold-300" />
               <blockquote className="mt-6 font-display text-2xl font-bold leading-snug sm:text-3xl">
-                Partnering with Brain Champions let us put our brand exactly where it belongs —
+                Partnering with Brain Champions let us put our brand exactly where it belongs,
                 alongside Nigeria&apos;s brightest students. The reach is real, the impact is
                 measurable, and we&apos;re proud of every scholarship it has funded.
               </blockquote>

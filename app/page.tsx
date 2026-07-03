@@ -79,7 +79,7 @@ export default function HomePage() {
               <p className="mt-5 text-base leading-relaxed text-royal-900/70">
                 Brain Champions is an exciting, fast-paced academic quiz TV show that brings together the
                 brightest students from across the nation in a thrilling battle of intellect, speed, and
-                precision. It&apos;s more than just a competition — it&apos;s a celebration of knowledge,
+                precision. It&apos;s more than just a competition, it&apos;s a celebration of knowledge,
                 curiosity, and the power of young minds.
               </p>
             </Reveal>
@@ -87,7 +87,7 @@ export default function HomePage() {
               <ul className="mt-6 space-y-3">
                 {[
                   "🎓 Top students go head-to-head across science, literature, history & technology.",
-                  "⚡ Educational, entertaining, and inspiring — your front-row seat to tomorrow's minds.",
+                  "⚡ Educational, entertaining, and inspiring, your front-row seat to tomorrow's minds.",
                   "🏆 Trophies, certificates, scholarships and sponsored opportunities for winners.",
                 ].map((t) => (
                   <li key={t} className="flex items-start gap-3 text-sm text-royal-900/75 sm:text-base">
@@ -190,7 +190,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Gallery — real moments */}
+      {/* Gallery, real moments */}
       <section className="bg-royal-50/60 py-20 sm:py-24">
         <div className="container-bc">
           <div className="flex flex-col items-start justify-between gap-6 md:flex-row md:items-end">
@@ -216,7 +216,7 @@ export default function HomePage() {
               </h2>
               <p className="mt-4 max-w-xl text-white/75">
                 Help decide which school wins the celebrity school award plus ₦1 million cash prize. Brain
-                Champions is not just a test of knowledge — it&apos;s about community pride and support.
+                Champions is not just a test of knowledge, it&apos;s about community pride and support.
               </p>
               <div className="mt-7 flex flex-wrap gap-3">
                 <CTAButton href="/vote" variant="gold">Cast Your Vote</CTAButton>

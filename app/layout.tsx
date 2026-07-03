@@ -12,7 +12,7 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-sans", display: "swa
 export const metadata: Metadata = {
   metadataBase: new URL("https://brainchampionstv.org"),
   title: {
-    default: "Brain Champions TV — Africa's Premier Academic Quiz Show",
+    default: "Brain Champions TV, Africa's Premier Academic Quiz Show",
     template: "%s · Brain Champions TV",
   },
   description: site.description,
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: site.producer }],
   openGraph: {
-    title: "Brain Champions TV — Africa's Premier Academic Quiz Show",
+    title: "Brain Champions TV, Africa's Premier Academic Quiz Show",
     description: site.description,
     url: "https://brainchampionstv.org",
     siteName: site.name,

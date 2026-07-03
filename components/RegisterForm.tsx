@@ -444,7 +444,7 @@ export default function RegisterForm() {
                           rows={4}
                           value={form.message}
                           onChange={(e) => set("message", e.target.value)}
-                          placeholder="Optional — share any details that help us route your request."
+                          placeholder="Optional, share any details that help us route your request."
                           className={`mt-2 ${inputClass} resize-y`}
                         />
                       </div>

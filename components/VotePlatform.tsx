@@ -250,7 +250,7 @@ export default function VotePlatform() {
                       aria-disabled={voted !== null}
                       aria-label={
                         voted !== null
-                          ? `Voting closed — you already voted`
+                          ? `Voting closed, you already voted`
                           : `Vote for ${school.name}`
                       }
                       className={`btn-gold w-full whitespace-nowrap px-6 py-3 sm:w-auto ${

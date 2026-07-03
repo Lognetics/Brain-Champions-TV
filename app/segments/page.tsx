@@ -8,7 +8,7 @@ import { segments, subjects } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Show Segments | Brain Champions TV",
   description:
-    "Explore every round of Brain Champions TV — from rapid-fire Trivia and the Spelling Bee to the collaborative Brain Stormer, plus the challenge categories coming next season.",
+    "Explore every round of Brain Champions TV, from rapid-fire Trivia and the Spelling Bee to the collaborative Brain Stormer, plus the challenge categories coming next season.",
 };
 
 // --- Local data ------------------------------------------------------------
@@ -57,7 +57,7 @@ const moreCategories: { name: string; icon: IconName; blurb: string }[] = [
   { name: "Lightning Round", icon: "bolt", blurb: "Sudden-death rapid questions where a single second decides the win." },
   { name: "Bonus Challenge", icon: "spark", blurb: "High-risk, high-reward questions that can swing an entire episode." },
   { name: "Visual Challenge", icon: "search", blurb: "Identify maps, diagrams, landmarks and figures from images on screen." },
-  { name: "Speed Mathematics", icon: "bolt", blurb: "Mental arithmetic against the clock — no calculators, just sharp minds." },
+  { name: "Speed Mathematics", icon: "bolt", blurb: "Mental arithmetic against the clock, no calculators, just sharp minds." },
   { name: "Science Challenge", icon: "brain", blurb: "Biology, chemistry and physics puzzles that reward curiosity." },
   { name: "History Challenge", icon: "book", blurb: "Journey through Nigerian and world history, dates and defining moments." },
   { name: "Geography Challenge", icon: "globe", blurb: "Continents, capitals, rivers and natural wonders across the globe." },

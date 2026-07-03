@@ -21,11 +21,11 @@ export const site = {
     address: "Da'ar Communication PLC, AIT Abuja",
   },
   socials: [
-    { label: "YouTube", href: "#", icon: "youtube" },
-    { label: "Instagram", href: "#", icon: "instagram" },
-    { label: "Facebook", href: "#", icon: "facebook" },
-    { label: "X", href: "#", icon: "x" },
-    { label: "TikTok", href: "#", icon: "tiktok" },
+    { label: "YouTube", href: "https://www.youtube.com/results?search_query=Brain+Champions+TV", icon: "youtube" },
+    { label: "Instagram", href: "https://www.instagram.com/", icon: "instagram" },
+    { label: "Facebook", href: "https://www.facebook.com/", icon: "facebook" },
+    { label: "X", href: "https://twitter.com/", icon: "x" },
+    { label: "TikTok", href: "https://www.tiktok.com/", icon: "tiktok" },
   ],
 };
 
@@ -101,7 +101,7 @@ export const images = {
   portraits: STUDENT_PORTRAITS,
   // Student faces used for avatars / showcase cards
   people: [...STUDENT_PORTRAITS, ...LIVE_EVENT],
-  // Wide banners — all real show photography
+  // Wide banners, all real show photography
   heroStock: LIVE_EVENT,
   wide: LIVE_EVENT,
   sponsors: [
@@ -145,7 +145,7 @@ export const segments: Segment[] = [
     name: "Brain Champions Trivia",
     short: "A 2-minute blitz of 20 rapid-fire questions.",
     description:
-      "A 2-minute blitz of 20 rapid-fire questions covering a wide range of topics — from history and geography to science and current affairs.",
+      "A 2-minute blitz of 20 rapid-fire questions covering a wide range of topics, from history and geography to science and current affairs.",
     scoring: ["1 point per correct answer"],
     focus: "Speed, quick recall, and general knowledge",
     image: asset("WhatsApp-Image-2025-06-02-at-19.25.52_14681ab6.jpg"),
@@ -188,12 +188,12 @@ export const whyPoints = [
   },
   {
     title: "Encourages Teamwork & Collaboration",
-    body: "From strategy to problem-solving, Brain Champions challenges students to work together, listen actively, and combine their strengths to achieve a common goal — essential skills both in and out of the classroom.",
+    body: "From strategy to problem-solving, Brain Champions challenges students to work together, listen actively, and combine their strengths to achieve a common goal, essential skills both in and out of the classroom.",
     icon: "users",
   },
   {
     title: "Develops Critical Thinking Skills",
-    body: "Each segment of the show is crafted to push students beyond memorization. They're required to analyze, reason, and respond under pressure — sharpening their minds and decision-making abilities in real time.",
+    body: "Each segment of the show is crafted to push students beyond memorization. They're required to analyze, reason, and respond under pressure, sharpening their minds and decision-making abilities in real time.",
     icon: "brain",
   },
   {
@@ -203,7 +203,7 @@ export const whyPoints = [
   },
   {
     title: "Spotlights Tomorrow's Leaders",
-    body: "By giving young scholars a platform to shine, Brain Champions inspires others and builds confidence in participants. It's not just a show — it's a launchpad for future innovators, thinkers, and changemakers.",
+    body: "By giving young scholars a platform to shine, Brain Champions inspires others and builds confidence in participants. It's not just a show, it's a launchpad for future innovators, thinkers, and changemakers.",
     icon: "star",
   },
 ];
@@ -216,11 +216,11 @@ export const values = [
   },
   {
     title: "Teamwork & Collaboration",
-    body: "Great minds don't just compete — they connect. We create spaces where students learn to work together, support one another, and grow stronger as a team.",
+    body: "Great minds don't just compete, they connect. We create spaces where students learn to work together, support one another, and grow stronger as a team.",
   },
   {
     title: "Critical Thinking",
-    body: "In a world that demands solutions, we champion the power of reasoning, analysis, and problem-solving — beyond rote learning.",
+    body: "In a world that demands solutions, we champion the power of reasoning, analysis, and problem-solving, beyond rote learning.",
   },
   {
     title: "Educational Empowerment",
@@ -235,10 +235,10 @@ export const values = [
 export const mission =
   "To ignite a passion for learning, showcase academic talent, and promote critical thinking and collaboration among students through fun and engaging competitions.";
 export const vision =
-  "To become the most recognized and respected educational competition in Africa — inspiring a new generation of thinkers, leaders, and changemakers.";
+  "To become the most recognized and respected educational competition in Africa, inspiring a new generation of thinkers, leaders, and changemakers.";
 
 export const aboutIntro =
-  "Brain Champions is Nigeria's premier academic quiz TV show, designed to celebrate the brilliance, creativity, and competitive spirit of young minds. We bring together high-achieving students from schools across the nation to compete in an electrifying, fast-paced contest of knowledge, intellect, and teamwork. From trivia and spelling bees to complex problem-solving, each episode is packed with learning, excitement, and inspiration. Brain Champions is more than a game show — it's a platform that shapes future leaders and inspires millions to value education, curiosity, and innovation.";
+  "Brain Champions is Nigeria's premier academic quiz TV show, designed to celebrate the brilliance, creativity, and competitive spirit of young minds. We bring together high-achieving students from schools across the nation to compete in an electrifying, fast-paced contest of knowledge, intellect, and teamwork. From trivia and spelling bees to complex problem-solving, each episode is packed with learning, excitement, and inspiration. Brain Champions is more than a game show, it's a platform that shapes future leaders and inspires millions to value education, curiosity, and innovation.";
 
 // --- FAQ (real copy) -------------------------------------------------------
 export const faqs = [
@@ -295,7 +295,7 @@ export const vote = {
   steps: [
     "Scroll through the list of competing schools",
     "Click on your favorite team",
-    "Submit your vote — that's it!",
+    "Submit your vote, that's it!",
   ],
 };
 
@@ -341,6 +341,10 @@ export const news = [
     category: "Competition Update",
     date: "Jun 12, 2026",
     img: 4,
+    body: [
+      "The stakes have never been higher. After weeks of gruelling group-stage battles, eight schools have earned their place in the Season 2 quarter finals, where a single wrong answer can end a team's journey.",
+      "Broadcast across the continent, the knockout stage introduces tougher Brain Stormer problems and a faster trivia round, rewarding the teams that stay calm under pressure. Fans can back their favourites through the voting platform, adding a People's Choice Bonus to the mix.",
+    ],
   },
   {
     title: "Brain Champions Reaches Over 3 Million Weekly Viewers",
@@ -349,6 +353,10 @@ export const news = [
     category: "Milestone",
     date: "May 30, 2026",
     img: 19,
+    body: [
+      "What began as a bold idea, celebrating academic excellence with the energy of a sports broadcast, has become appointment television for families across the country.",
+      "With over three million viewers tuning in each week and a fast-growing online audience, Brain Champions is proving that learning can be every bit as thrilling to watch as it is to take part in.",
+    ],
   },
   {
     title: "How Schools Can Nominate Their Brightest Students",
@@ -357,6 +365,10 @@ export const news = [
     category: "Guide",
     date: "May 18, 2026",
     img: 7,
+    body: [
+      "Participation in Brain Champions is completely free, and every secondary school in the country is welcome to apply. Schools typically select their team through internal competitions or academic performance assessments.",
+      "Principals and teachers can register online or reach the team directly by email. Once nominated, students receive orientation on the show format and the segments they will face on set.",
+    ],
   },
   {
     title: "Behind the Scenes: Inside a Live Brain Champions Recording",
@@ -365,6 +377,10 @@ export const news = [
     category: "Behind the Scenes",
     date: "May 4, 2026",
     img: 11,
+    body: [
+      "Long before the cameras roll, producers, question writers and judges assemble to lock every detail of an episode. The question vault is sealed, the buzzers are tested, and the set is lit for television.",
+      "When the students arrive, nerves quickly turn to focus. The result is the fast, fair and unforgettable competition audiences have come to love, captured live at AIT Abuja.",
+    ],
   },
   {
     title: "Sponsoring Brilliance: Why Partners Back Brain Champions",
@@ -373,6 +389,10 @@ export const news = [
     category: "Sponsorship",
     date: "Apr 22, 2026",
     img: 15,
+    body: [
+      "For partners, Brain Champions offers something rare, authentic alignment with education and a passionate national audience of students, parents and educators.",
+      "Sponsors help fund scholarships, prizes and the production itself, putting their brand alongside the country's brightest young minds while making a measurable impact on learning.",
+    ],
   },
   {
     title: "Meet the Judges Shaping This Season's Toughest Rounds",
@@ -381,6 +401,10 @@ export const news = [
     category: "Feature",
     date: "Apr 9, 2026",
     img: 9,
+    body: [
+      "Behind every question is a panel of educators and subject specialists whose job is to keep the competition rigorous and fair across science, literature, history and more.",
+      "Their standards are exacting, but so are the rewards, the students who rise to the challenge walk away with trophies, certificates and confidence that lasts far beyond the studio.",
+    ],
   },
 ];
 

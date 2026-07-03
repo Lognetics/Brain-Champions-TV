@@ -4,12 +4,13 @@ import Reveal from "@/components/Reveal";
 import Icon from "@/components/Icon";
 import { PageHero, SectionHeading, Pill, CTAButton } from "@/components/ui";
 import NewsroomGrid from "@/components/NewsroomGrid";
+import ArticleButton from "@/components/ArticleModal";
 import { news, images, site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Newsroom — Stories, Updates & Press | Brain Champions TV",
+  title: "Newsroom, Stories, Updates & Press | Brain Champions TV",
   description:
-    "The latest news, competition updates, milestones and press from Brain Champions TV — Nigeria's premier academic quiz show celebrating young minds.",
+    "The latest news, competition updates, milestones and press from Brain Champions TV, Nigeria's premier academic quiz show celebrating young minds.",
 };
 
 const featured = news[0];
@@ -57,9 +58,10 @@ export default function NewsroomPage() {
               </h2>
               <p className="mt-4 text-base leading-relaxed text-royal-900/70">{featured.excerpt}</p>
               <div className="mt-7">
-                <CTAButton href="/newsroom" variant="royal">
+                <ArticleButton article={featured} variant="royal">
                   Read Article
-                </CTAButton>
+                  <Icon name="arrow" size={16} />
+                </ArticleButton>
               </div>
             </div>
           </article>
@@ -111,7 +113,7 @@ export default function NewsroomPage() {
                 highlight="News First"
               />
               <p className="mt-3 max-w-md text-sm leading-relaxed text-royal-950/75">
-                Episode alerts, competition updates and behind-the-scenes stories — straight to your inbox.
+                Episode alerts, competition updates and behind-the-scenes stories, straight to your inbox.
               </p>
               <form className="mt-6 flex flex-col gap-3 sm:flex-row">
                 <label htmlFor="newsroom-email" className="sr-only">

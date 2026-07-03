@@ -79,6 +79,29 @@ body {
   }
 }
 
+/* Explicit keyframes so custom classes below animate regardless of whether
+   Tailwind emits its config-level keyframes (it only does so when an
+   animate-* utility is actually used in markup). */
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+@keyframes pulse-ring {
+  0% {
+    box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.7);
+  }
+  70% {
+    box-shadow: 0 0 0 12px rgba(239, 68, 68, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(239, 68, 68, 0);
+  }
+}
+
 /* Live dot */
 .live-dot {
   @apply relative inline-block h-2.5 w-2.5 rounded-full bg-red-500;

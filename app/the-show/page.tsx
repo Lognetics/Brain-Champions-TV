@@ -9,7 +9,7 @@ import { faqs, images, segments, subjects } from "@/lib/site";
 export const metadata = {
   title: "The Show",
   description:
-    "Inside Brain Champions — how Nigeria's premier academic quiz show works: the segments, scoring system, quiz categories, competition levels, eligibility and rules.",
+    "Inside Brain Champions, how Nigeria's premier academic quiz show works: the segments, scoring system, quiz categories, competition levels, eligibility and rules.",
 };
 
 // --- Local data (page-only; no shared files touched) -----------------------
@@ -69,7 +69,7 @@ const eligibility: string[] = [
   "Open to students currently enrolled in secondary schools across the country.",
   "Each school competes as a school-nominated team of selected students.",
   "Students may be chosen via internal competitions or academic performance.",
-  "Participation is completely free — there is no registration fee.",
+  "Participation is completely free, there is no registration fee.",
 ];
 
 const rules: string[] = [
@@ -96,7 +96,7 @@ export default function TheShowPage() {
         eyebrow="The Competition"
         title="Inside"
         highlight="Brain Champions"
-        subtitle="A fast-paced academic battle where the nation's sharpest secondary-school teams go head-to-head in rapid-fire trivia, spelling and collaborative problem-solving — all under the pressure of a live TV stage."
+        subtitle="A fast-paced academic battle where the nation's sharpest secondary-school teams go head-to-head in rapid-fire trivia, spelling and collaborative problem-solving, all under the pressure of a live TV stage."
       />
 
       <Marquee
@@ -125,7 +125,7 @@ export default function TheShowPage() {
               <p className="mt-5 text-base leading-relaxed text-royal-900/70 sm:text-lg">
                 Brain Champions encourages academic excellence, critical thinking, and quick
                 decision-making under pressure. Every episode is built around three signature
-                segments that test what students know — and how fast and clearly they can think
+                segments that test what students know, and how fast and clearly they can think
                 when the clock is running and the cameras are rolling.
               </p>
             </Reveal>
@@ -175,7 +175,7 @@ export default function TheShowPage() {
         </div>
       </section>
 
-      {/* 3. Competition Format — alternating rows ----------------------------- */}
+      {/* 3. Competition Format, alternating rows ----------------------------- */}
       <section className="bg-royal-50/60 py-20 sm:py-24">
         <div className="container-bc">
           <SectionHeading
@@ -183,7 +183,7 @@ export default function TheShowPage() {
             eyebrow="Competition Format"
             title="Three Segments,"
             highlight="One Champion."
-            subtitle="Every episode moves through the same three rounds — each rewarding a different blend of speed, knowledge and teamwork."
+            subtitle="Every episode moves through the same three rounds, each rewarding a different blend of speed, knowledge and teamwork."
           />
 
           <div className="mt-16 space-y-16 sm:space-y-20">
@@ -334,7 +334,7 @@ export default function TheShowPage() {
         </div>
       </section>
 
-      {/* 6. Competition Levels — journey -------------------------------------- */}
+      {/* 6. Competition Levels, journey -------------------------------------- */}
       <section className="relative overflow-hidden bg-royal-fade py-20 text-white sm:py-24">
         <div className="absolute inset-0 bg-royal-grid bg-[size:46px_46px] opacity-30" />
         <div className="absolute -right-20 -top-20 h-72 w-72 rounded-full bg-gold-400/15 blur-3xl" />
@@ -345,7 +345,7 @@ export default function TheShowPage() {
             eyebrow="Competition Levels"
             title="The Road to the"
             highlight="Grand Final."
-            subtitle="Every champion travels the same journey — from a school nomination to the national stage."
+            subtitle="Every champion travels the same journey, from a school nomination to the national stage."
           />
 
           <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-5">
@@ -427,7 +427,7 @@ export default function TheShowPage() {
               eyebrow="Behind the Scenes"
               title="Inside the"
               highlight="Studio."
-              subtitle="Real moments from live Brain Champions recordings — the buzzers, the teams and the tension."
+              subtitle="Real moments from live Brain Champions recordings, the buzzers, the teams and the tension."
             />
             <Reveal delay={0.1}>
               <CTAButton href="/watch" variant="royal">Watch Episodes</CTAButton>
@@ -464,7 +464,7 @@ export default function TheShowPage() {
               Put Your School on the <span className="text-gradient-gold">National Stage.</span>
             </h2>
             <p className="mt-4 text-base leading-relaxed text-white/75 sm:text-lg">
-              Now that you know how the show works, the next move is yours. Registration is free —
+              Now that you know how the show works, the next move is yours. Registration is free,
               nominate your brightest students and start the journey to the Grand Final.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">

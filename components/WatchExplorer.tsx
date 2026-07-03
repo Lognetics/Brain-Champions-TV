@@ -36,10 +36,10 @@ function categoryFilter(cat: Category, ep: Episode): boolean {
     case "Replays":
       return ep.tag === "Replay";
     case "Highlights":
-      // Subset flourish — show the shorter, punchier episodes.
+      // Subset flourish, show the shorter, punchier episodes.
       return parseInt(ep.duration, 10) <= 42;
     case "Behind the Scenes":
-      // No dedicated tag — show a representative subset, never crash.
+      // No dedicated tag, show a representative subset, never crash.
       return ep.img % 2 === 0;
     case "All":
     default:
@@ -80,7 +80,7 @@ export default function WatchExplorer() {
             <div className="group relative aspect-video w-full overflow-hidden rounded-3xl border border-white/10 shadow-lift">
               <Image
                 src={featuredImg}
-                alt={`${featured.title} — live stream`}
+                alt={`${featured.title}, live stream`}
                 fill
                 priority
                 sizes="(max-width:1024px) 100vw, 1024px"
@@ -298,7 +298,7 @@ export default function WatchExplorer() {
                     <div className="relative aspect-video overflow-hidden">
                       <Image
                         src={images.liveEvent[ep.img]}
-                        alt={`${ep.title} — ${ep.teams}`}
+                        alt={`${ep.title}, ${ep.teams}`}
                         fill
                         sizes="(max-width:640px) 100vw, (max-width:1024px) 50vw, 33vw"
                         className="object-cover transition-transform duration-500 group-hover:scale-105"
@@ -342,16 +342,27 @@ export default function WatchExplorer() {
               <p className="mt-0.5 text-sm text-royal-900/60">Share Brain Champions with your friends.</p>
             </div>
             <div className="flex items-center gap-2.5">
-              {(["youtube", "instagram", "facebook", "x", "tiktok"] as IconName[]).map((s) => (
-                <button
-                  key={s}
-                  type="button"
-                  aria-label={`Share on ${s}`}
-                  className="flex h-11 w-11 items-center justify-center rounded-full border border-royal-100 bg-white text-royal-700 transition hover:-translate-y-0.5 hover:border-royal-300 hover:text-royal-900"
-                >
-                  <Icon name={s} size={18} />
-                </button>
-              ))}
+              {(["youtube", "instagram", "facebook", "x", "tiktok"] as IconName[]).map((s) => {
+                const share: Record<string, string> = {
+                  facebook: "https://www.facebook.com/sharer/sharer.php?u=https://brainchampionstv.org",
+                  x: "https://twitter.com/intent/tweet?text=Watch%20Brain%20Champions%20TV&url=https://brainchampionstv.org",
+                  youtube: "https://www.youtube.com/results?search_query=Brain+Champions+TV",
+                  instagram: "https://www.instagram.com/",
+                  tiktok: "https://www.tiktok.com/",
+                };
+                return (
+                  <a
+                    key={s}
+                    href={share[s]}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`Share on ${s}`}
+                    className="flex h-11 w-11 items-center justify-center rounded-full border border-royal-100 bg-white text-royal-700 transition hover:-translate-y-0.5 hover:border-royal-300 hover:text-royal-900"
+                  >
+                    <Icon name={s} size={18} />
+                  </a>
+                );
+              })}
             </div>
           </div>
         </Reveal>

@@ -8,7 +8,7 @@ import RegisterForm from "@/components/RegisterForm";
 export const metadata = {
   title: "Register",
   description:
-    "Register for Brain Champions TV — Nigeria's premier academic quiz show. Participation is absolutely free for all selected schools and students. Schools, students, coaches, volunteers and sponsors welcome.",
+    "Register for Brain Champions TV, Nigeria's premier academic quiz show. Participation is absolutely free for all selected schools and students. Schools, students, coaches, volunteers and sponsors welcome.",
 };
 
 // Local "What happens next" process (page-specific content)
@@ -51,7 +51,7 @@ export default function RegisterPage() {
           eyebrow="Ways to Take Part"
           title="Pick the Path"
           highlight="That Fits You"
-          subtitle="Whether you run a school, study in one, coach a team, want to volunteer or sponsor the platform — there's a place for you."
+          subtitle="Whether you run a school, study in one, coach a team, want to volunteer or sponsor the platform, there's a place for you."
         />
         <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {registerTracks.map((track, i) => (

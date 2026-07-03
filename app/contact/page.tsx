@@ -9,7 +9,7 @@ import { faqs, site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Contact | Brain Champions TV",
   description:
-    "Get in touch with the Brain Champions TV team — for general enquiries, school registration, media & press, and sponsorship opportunities.",
+    "Get in touch with the Brain Champions TV team, for general enquiries, school registration, media & press, and sponsorship opportunities.",
 };
 
 const infoCards: {
@@ -24,7 +24,7 @@ const infoCards: {
     label: "Call Us",
     value: site.contact.phone,
     href: `tel:${site.contact.phone.replace(/\s+/g, "")}`,
-    hint: "Mon – Fri, 9am – 5pm",
+    hint: "Mon to Fri, 9am to 5pm",
   },
   {
     icon: "mail",
@@ -38,7 +38,7 @@ const infoCards: {
     label: "School Registration",
     value: site.contact.register,
     href: `mailto:${site.contact.register}`,
-    hint: "Register your school — it's free",
+    hint: "Register your school, it's free",
   },
   {
     icon: "pin",
@@ -92,7 +92,7 @@ export default function ContactPage() {
         eyebrow="Get in Touch"
         title="Contact Our"
         highlight="Education Experts"
-        subtitle="Get in touch with us today — we'd love to hear from you."
+        subtitle="Get in touch with us today, we'd love to hear from you."
         crumb="Contact"
       />
 
@@ -203,7 +203,7 @@ export default function ContactPage() {
           eyebrow="Find Us"
           title="Visit the"
           highlight="Studios"
-          subtitle={`${site.producer} — where the action happens.`}
+          subtitle={`${site.producer}, where the action happens.`}
         />
         <Reveal delay={0.1}>
           <div className="mt-10 overflow-hidden rounded-3xl border border-royal-100 shadow-card">

@@ -125,7 +125,7 @@ export default function Navbar() {
         </nav>
       </header>
 
-      {/* Full-screen mobile menu — its own opaque panel above the header */}
+      {/* Full-screen mobile menu, its own opaque panel above the header */}
       <AnimatePresence>
         {open && (
           <motion.div

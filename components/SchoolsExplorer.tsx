@@ -5,9 +5,11 @@ import Image from "next/image";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import Icon from "@/components/Icon";
 import { Pill } from "@/components/ui";
+import Modal from "@/components/Modal";
 import { schools, images } from "@/lib/site";
 
 type SortKey = "points" | "wins";
+type School = (typeof schools)[number];
 
 const statusTone: Record<string, "royal" | "gold" | "green" | "red"> = {
   "Quarter Finalist": "gold",
@@ -20,6 +22,7 @@ export default function SchoolsExplorer() {
   const [query, setQuery] = useState("");
   const [region, setRegion] = useState<string>("All");
   const [sort, setSort] = useState<SortKey>("points");
+  const [selected, setSelected] = useState<{ school: School; banner: string } | null>(null);
 
   const regions = useMemo(
     () => ["All", ...Array.from(new Set(schools.map((s) => s.region)))],
@@ -224,6 +227,7 @@ export default function SchoolsExplorer() {
 
                     <button
                       type="button"
+                      onClick={() => setSelected({ school, banner })}
                       className="btn-outline mt-5 w-full"
                       aria-label={`View profile for ${school.name}`}
                     >
@@ -241,6 +245,59 @@ export default function SchoolsExplorer() {
           </AnimatePresence>
         </motion.ul>
       )}
+
+      <Modal open={selected !== null} onClose={() => setSelected(null)} label={selected?.school.name}>
+        {selected && (
+          <div>
+            <div className="relative aspect-[2/1] w-full overflow-hidden rounded-t-[2rem]">
+              <Image src={selected.banner} alt={selected.school.name} fill sizes="640px" className="object-cover" />
+              <div className="absolute inset-0 bg-gradient-to-t from-royal-950/90 via-royal-950/30 to-transparent" />
+              <div className="absolute bottom-5 left-6 right-6">
+                <Pill tone={statusTone[selected.school.status] ?? "royal"}>
+                  <Icon name="medal" size={13} />
+                  {selected.school.status}
+                </Pill>
+                <h2 className="mt-3 font-display text-2xl font-bold text-white sm:text-3xl">
+                  {selected.school.name}
+                </h2>
+                <p className="mt-1 flex items-center gap-1.5 text-sm text-white/80">
+                  <Icon name="pin" size={15} className="text-gold-300" />
+                  {selected.school.region} · {selected.school.state}
+                </p>
+              </div>
+            </div>
+            <div className="p-7 sm:p-9">
+              <div className="grid grid-cols-3 gap-3">
+                {[
+                  { v: selected.school.points, l: "Points" },
+                  { v: selected.school.wins, l: "Wins" },
+                  { v: 5, l: "Contestants" },
+                ].map((s) => (
+                  <div key={s.l} className="rounded-2xl bg-royal-50/70 p-4 text-center">
+                    <p className="h-display text-2xl text-royal-800">{s.v}</p>
+                    <p className="mt-1 text-[0.7rem] font-semibold uppercase tracking-wider text-royal-900/50">{s.l}</p>
+                  </div>
+                ))}
+              </div>
+              <p className="mt-6 text-sm leading-relaxed text-royal-900/70">
+                {selected.school.name} represents {selected.school.state} in Season 2 of Brain Champions,
+                fielding a five-student team drawn from its brightest scholars. With {selected.school.wins}{" "}
+                {selected.school.wins === 1 ? "win" : "wins"} and {selected.school.points} points, the team
+                currently holds <span className="font-semibold text-royal-900">{selected.school.status}</span>{" "}
+                status on the road to the grand final.
+              </p>
+              <div className="mt-7 flex flex-wrap gap-3 border-t border-royal-100 pt-6">
+                <a href="/vote" className="btn-gold">
+                  <Icon name="vote" size={16} /> Vote for this School
+                </a>
+                <a href="/leaderboard" className="btn-outline">
+                  View Leaderboard
+                </a>
+              </div>
+            </div>
+          </div>
+        )}
+      </Modal>
     </section>
   );
 }

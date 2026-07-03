@@ -2,10 +2,11 @@
 
 import { useMemo, useState } from "react";
 import Image from "next/image";
-import Link from "next/link";
 import { motion, useReducedMotion } from "framer-motion";
 import Icon from "@/components/Icon";
 import { Pill } from "@/components/ui";
+import Modal from "@/components/Modal";
+import { ArticleContent, Article } from "@/components/ArticleModal";
 import { news, images } from "@/lib/site";
 
 // The first article is showcased as a featured hero on the page, so we
@@ -21,6 +22,7 @@ export default function NewsroomGrid() {
   }, []);
 
   const [active, setActive] = useState<string>("All");
+  const [selected, setSelected] = useState<Article | null>(null);
 
   const filtered = useMemo(
     () => (active === "All" ? gridNews : gridNews.filter((n) => n.category === active)),
@@ -64,7 +66,7 @@ export default function NewsroomGrid() {
           </span>
           <p className="mt-5 font-display text-lg font-bold text-royal-950">No stories here yet</p>
           <p className="mt-2 text-sm text-royal-900/60">
-            Try another category — fresh updates land here every week.
+            Try another category, fresh updates land here every week.
           </p>
         </div>
       ) : (
@@ -78,9 +80,10 @@ export default function NewsroomGrid() {
               viewport={{ once: true, margin: "-60px" }}
               transition={{ duration: 0.55, delay: (i % 3) * 0.08, ease: [0.16, 1, 0.3, 1] }}
             >
-              <Link
-                href="/newsroom"
-                className="group flex h-full flex-col overflow-hidden rounded-3xl border border-royal-100 bg-white shadow-card transition hover:-translate-y-1.5 hover:shadow-lift focus:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 focus-visible:ring-offset-2"
+              <button
+                type="button"
+                onClick={() => setSelected(item)}
+                className="group flex h-full w-full flex-col overflow-hidden rounded-3xl border border-royal-100 bg-white text-left shadow-card transition hover:-translate-y-1.5 hover:shadow-lift focus:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 focus-visible:ring-offset-2"
               >
                 <div className="relative aspect-[16/10] overflow-hidden">
                   <Image
@@ -111,11 +114,15 @@ export default function NewsroomGrid() {
                     <Icon name="arrow" size={16} className="transition-transform group-hover:translate-x-1" />
                   </span>
                 </div>
-              </Link>
+              </button>
             </motion.li>
           ))}
         </ul>
       )}
+
+      <Modal open={selected !== null} onClose={() => setSelected(null)} label={selected?.title}>
+        {selected && <ArticleContent article={selected} />}
+      </Modal>
     </section>
   );
 }
