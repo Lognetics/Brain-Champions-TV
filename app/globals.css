@@ -11,6 +11,19 @@ html {
   scroll-behavior: smooth;
 }
 
+/* Mobile view: scale the whole type system down 20% (rem-based). */
+@media (max-width: 767px) {
+  html {
+    font-size: 80%;
+  }
+  /* Keep form fields >=16px equivalent to avoid iOS focus-zoom. */
+  input,
+  select,
+  textarea {
+    font-size: 1rem;
+  }
+}
+
 body {
   background: var(--bg);
   color: var(--fg);

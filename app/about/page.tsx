@@ -14,15 +14,14 @@ export const metadata = {
 // Icons paired to the 5 real values (order matches values[] in lib/site)
 const valueIcons: IconName[] = ["medal", "users", "brain", "spark", "star"];
 
-// Production & judging panel — plausible Nigerian names with invented role labels,
-// presented tastefully as the team behind the show.
+// The real stars of the show — students from schools across the nation.
 const team: { name: string; role: string; img: string }[] = [
-  { name: "Dr. Emeka Adeyẹmi", role: "Quiz Master", img: images.people[0] },
-  { name: "Prof. Ngozi Okafor", role: "Head Judge", img: images.people[1] },
-  { name: "Tunde Bakare", role: "Executive Producer", img: images.people[2] },
-  { name: "Aisha Mohammed", role: "Subject Lead — Sciences", img: images.people[3] },
-  { name: "Chinedu Nwachukwu", role: "Subject Lead — Humanities", img: images.people[4] },
-  { name: "Fatima Bello", role: "Production Director", img: images.people[5] },
+  { name: "Greenfield International College", role: "Team Captain", img: images.portraits[0] },
+  { name: "Loyola Jesuit College", role: "Trivia Whiz", img: images.portraits[1] },
+  { name: "Air Force Comprehensive School", role: "Spelling Ace", img: images.portraits[2] },
+  { name: "Federal Government College, Enugu", role: "Brain Stormer", img: images.portraits[3] },
+  { name: "Christ the King College", role: "Fast Recall", img: images.portraits[4] },
+  { name: "Government College, Kano", role: "Rising Star", img: images.portraits[5] },
 ];
 
 export default function AboutPage() {
@@ -256,10 +255,10 @@ export default function AboutPage() {
       <section className="container-bc py-20 sm:py-24">
         <SectionHeading
           align="center"
-          eyebrow="The People Behind the Show"
-          title="Meet the Production &"
-          highlight="Judging Panel."
-          subtitle="A dedicated team of educators, subject experts and producers ensures every round is fair, rigorous and unforgettable."
+          eyebrow="The Stars of the Show"
+          title="The Faces of"
+          highlight="Brain Champions."
+          subtitle="Real students from schools across the nation — the brilliant young minds who bring the arena to life every single episode."
         />
         <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {team.map((member, i) => (

@@ -191,28 +191,17 @@ export default function SponsorsPage() {
           <figure className="relative overflow-hidden rounded-[2.5rem] bg-royal-900 p-8 text-white shadow-lift sm:p-12 lg:p-16">
             <div className="absolute inset-0 bg-royal-grid bg-[size:40px_40px] opacity-20" />
             <div className="absolute -left-16 -top-16 h-72 w-72 rounded-full bg-gold-400/15 blur-3xl" />
-            <div className="relative z-10 grid items-center gap-10 lg:grid-cols-[1fr_auto]">
-              <div>
-                <Icon name="quote" size={44} className="text-gold-300" />
-                <blockquote className="mt-6 font-display text-2xl font-bold leading-snug sm:text-3xl">
-                  Partnering with Brain Champions let us put our brand exactly where it belongs —
-                  alongside Nigeria&apos;s brightest students. The reach is real, the impact is
-                  measurable, and we&apos;re proud of every scholarship it has funded.
-                </blockquote>
-                <figcaption className="mt-7">
-                  <p className="font-semibold text-white">Mrs. Adunni Bello</p>
-                  <p className="text-sm text-white/60">Head of Brand &amp; CSR, Foundational Partner</p>
-                </figcaption>
-              </div>
-              <div className="relative mx-auto h-40 w-40 shrink-0 overflow-hidden rounded-3xl border-4 border-white/10 shadow-lift sm:h-48 sm:w-48 lg:h-56 lg:w-56">
-                <Image
-                  src={images.people[2]}
-                  alt="Mrs. Adunni Bello"
-                  fill
-                  sizes="(max-width:640px) 160px, 224px"
-                  className="object-cover"
-                />
-              </div>
+            <div className="relative z-10 mx-auto max-w-3xl text-center">
+              <Icon name="quote" size={48} className="mx-auto text-gold-300" />
+              <blockquote className="mt-6 font-display text-2xl font-bold leading-snug sm:text-3xl">
+                Partnering with Brain Champions let us put our brand exactly where it belongs —
+                alongside Nigeria&apos;s brightest students. The reach is real, the impact is
+                measurable, and we&apos;re proud of every scholarship it has funded.
+              </blockquote>
+              <figcaption className="mt-7">
+                <p className="font-semibold text-white">Brand &amp; CSR Team</p>
+                <p className="text-sm text-white/60">Foundational Partner</p>
+              </figcaption>
             </div>
           </figure>
         </Reveal>

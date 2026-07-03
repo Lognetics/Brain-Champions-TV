@@ -51,84 +51,59 @@ export const mobileTabs = [
   { label: "Vote", href: "/vote", icon: "vote" },
 ];
 
-// --- Image collections (real assets) --------------------------------------
+// --- Image collections -----------------------------------------------------
+// ONLY authentic images from the original site are used: real photos from
+// Brain Champions show recordings / school activations, and real student
+// portrait photography. No stock imagery.
+
+// Candid photos from real Brain Champions recordings & school visits
+const LIVE_EVENT = [
+  "WhatsApp-Image-2025-06-02-at-19.25.49_7ea9b320.jpg",
+  "WhatsApp-Image-2025-06-02-at-19.25.50_595a1c3e.jpg",
+  "WhatsApp-Image-2025-06-02-at-19.25.50_c95b1005.jpg",
+  "WhatsApp-Image-2025-06-02-at-19.25.51_7886c5e7.jpg",
+  "WhatsApp-Image-2025-06-02-at-19.25.51_a4b8f0f6.jpg",
+  "WhatsApp-Image-2025-06-02-at-19.25.51_dce699f7.jpg",
+  "WhatsApp-Image-2025-06-02-at-19.25.52_14681ab6.jpg",
+  "WhatsApp-Image-2025-06-02-at-19.25.52_5fa18fb7.jpg",
+  "WhatsApp-Image-2025-06-02-at-19.25.53_55e89548.jpg",
+  "WhatsApp-Image-2025-06-02-at-19.25.53_7925ebf2.jpg",
+  "WhatsApp-Image-2025-06-02-at-19.25.53_89a519ee.jpg",
+  "WhatsApp-Image-2025-06-02-at-19.25.54_1de87de8.jpg",
+  "WhatsApp-Image-2025-06-02-at-19.25.54_803bc6df.jpg",
+  "WhatsApp-Image-2025-06-02-at-19.25.54_bd20d2ab.jpg",
+  "WhatsApp-Image-2025-06-02-at-19.25.55_08f3141d.jpg",
+  "WhatsApp-Image-2025-06-02-at-19.25.55_0dc3e9f8.jpg",
+  "WhatsApp-Image-2025-06-02-at-19.25.55_4858edf2.jpg",
+  "WhatsApp-Image-2025-06-02-at-19.25.55_9f11ee47.jpg",
+  "WhatsApp-Image-2025-06-02-at-19.25.55_ebcb8f3a.jpg",
+  "WhatsApp-Image-2025-06-02-at-19.25.56_0bfc8654.jpg",
+  "WhatsApp-Image-2025-06-02-at-19.25.56_3fe49949.jpg",
+  "WhatsApp-Image-2025-06-02-at-19.25.56_88fd019e.jpg",
+  "WhatsApp-Image-2025-06-04-at-06.24.51_a4f87bca.jpg",
+].map(asset);
+
+// Real student portrait photography (graduation / promo cut-outs)
+const STUDENT_PORTRAITS = [
+  "klasddak-scaled.jpg",
+  "jka.kd_-scaled.jpg",
+  "kksdjaj-scaled.jpg",
+  "Untitled-1jkjikueo-scaled.jpg",
+  "Untitled-1lksdo-scaled.jpg",
+  "Untitled-1kj-scaled.jpg",
+  "Untitled-1-2-scaled.jpg",
+].map(asset);
+
 export const images = {
   logo: site.logo,
   studentsRing: asset("unnamed-file.png"),
-  heroStock: [
-    asset("W8U4K5K.jpg"),
-    asset("PHXD8TK.jpg"),
-    asset("P2A39TB.jpg"),
-    asset("PFYUGDT.jpg"),
-    asset("PLMQ3CW.jpg"),
-  ],
-  // Authentic photos from real Brain Champions show recordings / school visits
-  liveEvent: [
-    "WhatsApp-Image-2025-06-02-at-19.25.49_7ea9b320.jpg",
-    "WhatsApp-Image-2025-06-02-at-19.25.50_595a1c3e.jpg",
-    "WhatsApp-Image-2025-06-02-at-19.25.50_c95b1005.jpg",
-    "WhatsApp-Image-2025-06-02-at-19.25.51_7886c5e7.jpg",
-    "WhatsApp-Image-2025-06-02-at-19.25.51_a4b8f0f6.jpg",
-    "WhatsApp-Image-2025-06-02-at-19.25.51_dce699f7.jpg",
-    "WhatsApp-Image-2025-06-02-at-19.25.52_14681ab6.jpg",
-    "WhatsApp-Image-2025-06-02-at-19.25.52_5fa18fb7.jpg",
-    "WhatsApp-Image-2025-06-02-at-19.25.53_55e89548.jpg",
-    "WhatsApp-Image-2025-06-02-at-19.25.53_7925ebf2.jpg",
-    "WhatsApp-Image-2025-06-02-at-19.25.53_89a519ee.jpg",
-    "WhatsApp-Image-2025-06-02-at-19.25.54_1de87de8.jpg",
-    "WhatsApp-Image-2025-06-02-at-19.25.54_803bc6df.jpg",
-    "WhatsApp-Image-2025-06-02-at-19.25.54_bd20d2ab.jpg",
-    "WhatsApp-Image-2025-06-02-at-19.25.55_08f3141d.jpg",
-    "WhatsApp-Image-2025-06-02-at-19.25.55_0dc3e9f8.jpg",
-    "WhatsApp-Image-2025-06-02-at-19.25.55_4858edf2.jpg",
-    "WhatsApp-Image-2025-06-02-at-19.25.55_9f11ee47.jpg",
-    "WhatsApp-Image-2025-06-02-at-19.25.55_ebcb8f3a.jpg",
-    "WhatsApp-Image-2025-06-02-at-19.25.56_0bfc8654.jpg",
-    "WhatsApp-Image-2025-06-02-at-19.25.56_3fe49949.jpg",
-    "WhatsApp-Image-2025-06-02-at-19.25.56_88fd019e.jpg",
-    "WhatsApp-Image-2025-06-04-at-06.24.51_a4f87bca.jpg",
-  ].map(asset),
-  // Stock portraits (teachers / judges / mentors)
-  people: [
-    "SR-3.jpg",
-    "SR-4.jpg",
-    "SR-5.jpg",
-    "SR-6.jpg",
-    "SR-7.jpg",
-    "SR-8.jpg",
-    "SR-9.jpg",
-    "SR-10.jpg",
-    "SR-11.jpg",
-    "SR-12.jpg",
-    "SR-13.jpg",
-    "SR-24.jpg",
-    "SR-25.jpg",
-  ].map(asset),
-  // Tall student/contestant portraits
-  portraits: [
-    "klasddak-scaled.jpg",
-    "jka.kd_-scaled.jpg",
-    "kksdjaj-scaled.jpg",
-    "Untitled-1jkjikueo-scaled.jpg",
-    "Untitled-1lksdo-scaled.jpg",
-    "Untitled-1kj-scaled.jpg",
-    "Untitled-1-2-scaled.jpg",
-  ].map(asset),
-  wide: [
-    "SR-2.jpg",
-    "SR-14.jpg",
-    "SR-15.jpg",
-    "SR-16.jpg",
-    "SR-17.jpg",
-    "SR-18.jpg",
-    "SR-19.jpg",
-    "SR-20.jpg",
-    "SR-21.jpg",
-    "SR-22.jpg",
-    "SR-26.jpg",
-    "SR-30.jpg",
-    "SR-36.jpg",
-  ].map(asset),
+  liveEvent: LIVE_EVENT,
+  portraits: STUDENT_PORTRAITS,
+  // Student faces used for avatars / showcase cards
+  people: [...STUDENT_PORTRAITS, ...LIVE_EVENT],
+  // Wide banners — all real show photography
+  heroStock: LIVE_EVENT,
+  wide: LIVE_EVENT,
   sponsors: [
     "A-1-1.png",
     "A-2-1.png",
@@ -173,7 +148,7 @@ export const segments: Segment[] = [
       "A 2-minute blitz of 20 rapid-fire questions covering a wide range of topics — from history and geography to science and current affairs.",
     scoring: ["1 point per correct answer"],
     focus: "Speed, quick recall, and general knowledge",
-    image: asset("SR-14.jpg"),
+    image: asset("WhatsApp-Image-2025-06-02-at-19.25.52_14681ab6.jpg"),
   },
   {
     slug: "spelling-bee",
@@ -185,7 +160,7 @@ export const segments: Segment[] = [
       "Each team member spells 3 academically-rooted words with only 15 seconds per word.",
     scoring: ["1 point per correct spelling"],
     focus: "Language skills, vocabulary, and confidence",
-    image: asset("SR-16.jpg"),
+    image: asset("WhatsApp-Image-2025-06-02-at-19.25.55_08f3141d.jpg"),
   },
   {
     slug: "brain-stormer",
@@ -200,7 +175,7 @@ export const segments: Segment[] = [
       "1 point for opposing team if they correct a wrong answer",
     ],
     focus: "Logic, strategy, teamwork, and analytical thinking",
-    image: asset("SR-17.jpg"),
+    image: asset("WhatsApp-Image-2025-06-02-at-19.25.53_89a519ee.jpg"),
   },
 ];
 
